@@ -2,7 +2,7 @@
 NGUI with Masked Atlas Image
 ----------------------------
 
-Mask 이미지 사용 전에 우선 Editor 폴더 내에 [TextureModifier.cs](https://github.com/keijiro/unity-alphamask/blob/master/Assets/Editor/TextureModifier.cs) 파일을 복사합니다. (첨부한 zip 파일 내에 있습니다.) 이 파일의 원본은 [여기](https://github.com/keijiro/unity-alphamask/blob/master/Assets/Editor/TextureModifier.cs)에서 확인할 수 있습니다. 
+Mask 이미지 사용 전에 우선 Editor 폴더 내에 [TextureModifier.cs](https://github.com/keijiro/unity-alphamask/blob/master/Assets/Editor/TextureModifier.cs) 파일을 복사합니다. 
 
 Mask 이미지의 사용 방법은 아래와 같습니다. 
 
