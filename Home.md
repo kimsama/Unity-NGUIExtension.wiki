@@ -18,7 +18,7 @@ Mask 이미지의 사용 방법은 아래와 같습니다.
 UIShaderSprite
 --------------
 
-UiShaderSprite 컴포넌트는 실행 시간에 Atlas 이미지의 특정 스프라이트만 다른 셰이더를 사용해서 렌더링하고자 할 때 사용하기 위한 컴포넌트입니다. 
+[UiShaderSprite](https://github.com/kimsama/Unity-NGUIExtension/blob/master/Assets/NGUI-Extension/Scripts/UI/UIShaderSprite.cs) 컴포넌트는 실행 시간에 Atlas 이미지의 특정 스프라이트만 다른 셰이더를 사용해서 렌더링하고자 할 때 사용하기 위한 컴포넌트입니다. 
 
 예를 들어 게임에 사용하는 카드 이미지가 있는데, 이 카드 이미지가 전투 중 HP가 0이 되어 사망하는 시점에서는 흑백 이미지로 렌더링하고자 하는 경우와 같이 셰이더를 이용해서 해당 이미지만 다른 방법으로 렌더링하고 싶은 경우에 유용한 컴포넌트입니다. 
 
