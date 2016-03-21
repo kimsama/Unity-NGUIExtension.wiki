@@ -11,7 +11,7 @@ Mask 이미지의 사용 방법은 아래와 같습니다.
 3.  새로 복제한 Atlas 파일 이미지 파일 이름이 'with alpha.png'  접미사를 가지도록 파일 이름을 변경합니다. (예: facebook.png -> facebook with alpha.png)
 4.  변경시 'atlas 파일 이름 mask.asset'  의 마스크 이미지가 자동으로 생성됩니다. (TextureModifier.cs 코드 참조)
 5.  Atlas 이미지의 머티리얼을 선택합니다. 
-6.  Atlas 이미지의 머티리얼의 셰이더를 'Unlit/Transparent Colored AlphaMasked' 로 변경합니다. (마스크 이미지를 사용해서 렌더링하기 위함)
+6.  Atlas 이미지의 머티리얼의 셰이더를 '[Unlit/Transparent Colored AlphaMasked](https://github.com/kimsama/Unity-NGUIExtension/blob/master/Assets/NGUI-Extension/Resources/Shaders/Transparent%20Colored%20Masked.shader)' 로 변경합니다. (마스크 이미지를 사용해서 렌더링하기 위함)
 7.  이후 나머지 과정은 NGUI의 UISprite를 사용해서 작업하는 것과 동일합니다. (UiShaderSprite 를 사용하지 않아도 관계 없습니다)
 
 
